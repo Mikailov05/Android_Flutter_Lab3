@@ -1,17 +1,48 @@
-# flutter_lab3_app
+# Лабораторная работа №3
+## Flutter: структура UI и компонентный подход
 
-A new Flutter project.
+**Студент:** Ахмед  
+**Группа:** ИСП-231  
+**Дата сдачи:** 21.04.2026
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## Что изучил в ходе работы
 
-A few resources to get you started if this is your first Flutter project:
+1. **Создание собственных виджетов** — научился выносить UI-компоненты в отдельные классы, наследующие `StatelessWidget` и `StatefulWidget`, что делает код более организованным и переиспользуемым.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+2. **Работа с assets (изображениями)** — освоил подключение ресурсов в `pubspec.yaml` и отображение изображений через `Image.asset()`.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+3. **Управление состоянием приложения** — разобрался с разницей между `StatelessWidget` (статичный UI) и `StatefulWidget` (динамический UI с изменяемыми данными), научился использовать `setState()` для перерисовки интерфейса.
+
+4. **Компоновка UI через Column и Center** — научился вертикально располагать элементы с помощью `Column` и центрировать их с помощью `Center`.
+
+5. **Генерация случайных чисел** — освоил использование класса `Random` для генерации случайных значений и применения их для выбора случайного изображения игральной кости.
+
+---
+
+## Ссылка на репозиторий
+
+[GitHub - Flutter_Lab3](https://github.com/Mikailov05/Android_Flutter_Lab3.git)*
+
+---
+
+## Инструкция по запуску
+
+1. **Клонировать репозиторий:**
+   ```bash
+   git clone <https://github.com/Mikailov05/Android_Flutter_Lab3.git>
+   cd Flutter_Lab3
+Установить зависимости:
+
+bash
+flutter pub get
+Запустить приложение:
+
+bash
+flutter run -d chrome
+или для Android/iOS:
+
+bash
+flutter run
+Убедиться, что изображения игральных костей загружаются — при нажатии на кнопку "Roll Dice" должна меняться картинка с кубиком на случайную грань.
